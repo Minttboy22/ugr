@@ -12,8 +12,6 @@ background: #005eb8;
     padding: 0 !important;
 }
 
-
-}
 .tiny_snippet_widget_buttons:is(:nth-child(4), :nth-child(7), :nth-child(8), :nth-child(11), :nth-child(12), :nth-child(13)) .btn-info {
   background: #003D75;
 }
@@ -1099,7 +1097,7 @@ margin-right: 4px;
 a.btn-secondary {
   background-color: #666;
   height: fit-content;
-  margin-top: 2px !important;
+  /*margin-top: 0px !important;*/
 }
 
 .editing #editingbutton .btn, .editing #editingbutton input[type="submit"], .editing #editingbutton a:hover, .purgecaches a, .tool_dataprivacy a {
@@ -1168,7 +1166,7 @@ font-size: 1rem;
 .block-region .tree_item:focus-within {
   padding: 0px 2px;
   width: fit-content;
-  background: #005eb825;
+  background-color: #005eb825;
   border-radius: 8px;
   color: #004b92 !important;
   border: 0 !important;
@@ -1186,6 +1184,14 @@ font-size: 1rem;
   outline: none !important;
   box-shadow: none !important;
   border: 0 !important;
+}
+
+/* 3. Impide que el ícono de carga se repita detrás del texto */
+.block-region .loading,
+.block-region .loading .tree_item,
+.block-region .tree_item.loading,
+.block-region [aria-busy="true"] .tree_item {
+  background-repeat: no-repeat !important;
 }
 
 .block > .content {
@@ -3310,6 +3316,17 @@ height: auto !important;
     opacity: 40%;
 }
 
+/*animación para celeste*/
+
+.back-color3 img {
+  transition: 0.15s !important;
+}
+
+.back-color3 img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.3);
+}
+
 display-item-color3 {
 border: none !important;
 }
@@ -3626,6 +3643,50 @@ grid-template-columns: repeat(1, 1fr) !important;
 }
 
 .cronograma_sem tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 8px;
+}
+
+.cronograma_doc {
+    box-sizing: border-box;
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.cronograma_doc thead{
+    background-color: #1C8745; color: white; height: 2.5rem; text-align: center;
+}
+
+.cronograma_doc thead th {
+    font-weight: normal;
+}
+
+.cronograma_doc tbody tr:nth-child(odd) {
+    background-color:  #1C874575;
+}
+
+.cronograma_doc tbody tr:nth-child(even) {
+    background-color:  #1C874550;
+}
+
+.cronograma_doc td {
+    padding:0.5rem 1rem;
+}
+
+.cronograma_doc th:first-child{
+    border-top-left-radius: 8px;
+}
+
+.cronograma_doc th:nth-last-child(1){
+    border-top-right-radius: 8px;
+}
+
+.cronograma_doc tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 8px;
+}
+
+.cronograma_doc tbody tr:last-child td:last-child {
     border-bottom-right-radius: 8px;
 }
 
@@ -4274,9 +4335,47 @@ border: solid 2px #111;
 
 /*estilo de los botones Genérico*/
 
+/*orden*/
+
+#tiny_generico_widgets_selectorpanel .tab-content {
+  display: grid !important;
+  grid-template-areas: "head head"
+                         "marco_videos banner1r"
+                         "tarj_doc banner2rv2"
+                         "etiq banner3r"
+                         ". banner2r" !important;
+  grid-template-columns: 1fr 1fr !important;
+  align-items: center !important;
+}
+
+#tiny_generico_widgets_selectorpanel .tab-content :nth-child(1) {grid-area: head; align-content: center;}
+#tiny_generico_widgets_selectorpanel .tab-content :nth-child(2) {grid-area: marco_videos; align-content: center;}
+#tiny_generico_widgets_selectorpanel .tab-content :nth-child(3) {grid-area: tarj_doc; align-content: center;}
+#tiny_generico_widgets_selectorpanel .tab-content :nth-child(4) {grid-area: banner2r; align-content: center;}
+#tiny_generico_widgets_selectorpanel .tab-content :nth-child(5) {grid-area: banner1r; align-content: center;}
+#tiny_generico_widgets_selectorpanel .tab-content :nth-child(6) {grid-area: banner3r; align-content: center;}
+#tiny_generico_widgets_selectorpanel .tab-content :nth-child(7) {grid-area: etiq; align-content: center;}
+#tiny_generico_widgets_selectorpanel .tab-content :nth-child(8) {grid-area: banner2rv2; align-content: center;}
+
+/*.tiny_generico_form .tab-content :nth-child(1) {grid-area: head; align-content: center;}
+.tiny_generico_form .tab-content :nth-child(2) {grid-area: marco_videos; align-content: center;}
+.tiny_generico_form .tab-content :nth-child(3) {grid-area: tarj_doc; align-content: center;}
+.tiny_generico_form .tab-content :nth-child(4) {grid-area: banner2r; align-content: center;}
+.tiny_generico_form .tab-content :nth-child(5) {grid-area: banner1r; align-content: center;}
+.tiny_generico_form .tab-content :nth-child(6) {grid-area: banner3r; align-content: center;}
+.tiny_generico_form .tab-content :nth-child(7) {grid-area: etiq; align-content: center;}
+.tiny_generico_form .tab-content :nth-child(8) {grid-area: banner2rv2; align-content: center;}*/
+
+.tiny_generico_form .tab-content div {
+  width: auto !important;
+  display: flex; /**/
+}
+
 .tiny_generico_widget_buttons .btn.btn-info {
   background: #005eb8;
   margin-top: 0.5rem;
+  margin-left: 10%;
+  width: 70% !important;
 }
 
 .tiny_generico_widget_buttons .btn.btn-info:hover {
@@ -4305,6 +4404,21 @@ border: solid 2px #111;
   max-width: 600px;
   margin: 0 auto;
 }
+
+#Cuerpo.tiny_generico_widget_field {
+  width: 70% !important;
+}
+
+.tiny_generico_widgetoptionlabel {
+  width: 180px;
+  padding: 0 10px;
+  position: relative;
+  top: 4px;
+}
+
+.tiny_generico_widget_field {
+  width: 33%;
+}  
 
 /*estilos para cuestionarios*/
 
@@ -4567,11 +4681,13 @@ display: flex;
 .asist_doc_tabla table {
   margin: 1rem 1rem 2rem;
   text-align: center;
+  font-weight: 100 !important;
 }
 
 .asist_doc_tabla thead {
   background-color: #005eb8;
   color: white;
+  font-weight: 100 !important;
 }
 
 .asist_doc_tabla tbody tr:nth-child(odd) {
@@ -5094,4 +5210,239 @@ button, .btn-primary, a.btn-primary, a.btn-primary:visited, .backup-restore .sin
 
 .video_frame_container {
   z-index: 1;
+}
+
+/*recurso lección*/
+
+.lessonbutton a {
+  box-shadow: 0 0 0 0 !important;
+  transition: 0s !important;
+  background: #005eb8;
+}
+
+.lessonbutton a:hover {
+  background: #004b92;
+  box-shadow: 0 0 0 0 !important;
+}
+
+.lessonbutton.standardbutton {
+  margin-left: 1rem;
+}
+
+.lessonbutton.standardbutton .btn-secondary {
+  margin-left: 0rem;
+}
+
+.alert {
+  margin: 1rem 0;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+#block-region-side-post h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem !important;
+}
+
+/*tarjetas bienvenida*/
+
+.container_tarjetas_bienvenida {
+  display: grid;
+  grid-template-columns: repeat(2, 250px);
+  gap: 50px;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+@media(width < 1000px) {
+  .container_tarjetas_bienvenida {
+    grid-template-columns: 250px;
+  }
+}
+
+.container_tarjetas_bienvenida .tarjeta {
+  background: #D1EBFF;
+  color: #005eb8;
+  width: 250px;
+  min-height: 320px;
+  border-radius: 16px;
+  box-shadow: #00000075 -4px 4px 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.container_tarjetas_bienvenida .header_tarjeta {
+  background: #005eb8;
+  color: white;
+  height: fit-content;
+  width: 100%;
+  position: relative;
+  top: 0;
+  text-align: center;
+  border-radius: 16px 16px 0 0;
+}
+
+.container_tarjetas_bienvenida .tarjeta .texto_tarjeta {
+  padding: 1rem;
+}
+
+.container_tarjetas_bienvenida .tarjeta h1 {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: white !important; 
+  padding: 0.5rem 1rem;
+  font-size: 1.5rem;
+}
+
+.container_tarjetas_bienvenida .button_container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.container_tarjetas_bienvenida .tarjeta a {
+  self-align: center;
+  border: 0;
+  background: #005eb8;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 12px;
+ cursor: pointer;
+  margin-bottom: 0.5rem;
+}
+
+.container_tarjetas_bienvenida .tarjeta a:hover {
+  background: #004b92;
+}
+
+.container_botones_bienvenida {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+/*@media(width < 1000px) {
+  .container_botones_bienvenida {
+    grid-template-columns: 250px;
+  }
+}*/
+
+.container_botones_bienvenida .botones_tarjeta {
+  background: #005eb850;
+  border-radius: 16px;
+  width: 250px;
+}
+
+.container_botones_bienvenida .header_botones_tarjeta {
+  background: #005eb8;
+  color: white;
+  height: fit-content;
+  width: 100%;
+  position: relative;
+  top: 0;
+  text-align: center;
+  border-radius: 16px 16px 0 0;
+}
+
+.container_botones_bienvenida .botones_tarjeta {
+  padding: 0rem;
+}
+
+.container_botones_bienvenida .botones_tarjeta h1 {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: white !important; 
+  padding: 0.5rem 1rem;
+  font-size: 1.5rem;
+}
+
+.container_botones_bienvenida .button_container {
+  display: flex;
+  justify-content: center;
+  margin: 0.75rem;
+  text-align: center;
+}
+
+.container_botones_bienvenida .botones_tarjeta a {
+  self-align: center;
+  border: 0;
+  background: #005eb8;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 12px;
+ cursor: pointer;
+  margin-bottom: 0rem;
+}
+
+.container_botones_bienvenida .botones_tarjeta a:hover {
+  background: #004b92;
+}
+
+/*tarjetas podología*/
+
+.container_tarjetas_podologia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.container_tarjetas_podologia .tarjeta {
+  background: #D1EBFF;
+  color: #005eb8;
+  width: 250px;
+  min-height: 320px;
+  border-radius: 16px;
+  box-shadow: #00000075 -4px 4px 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.container_tarjetas_podologia .header_tarjeta {
+  background: #005eb8;
+  color: white;
+  height: fit-content;
+  width: 100%;
+  position: relative;
+  top: 0;
+  text-align: center;
+  border-radius: 16px 16px 0 0;
+}
+
+.container_tarjetas_podologia .tarjeta .texto_tarjeta {
+  padding: 1rem;
+}
+
+.container_tarjetas_podologia .tarjeta h1 {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: white !important; 
+  padding: 0.5rem 1rem;
+  font-size: 1.5rem;
+}
+
+.container_tarjetas_podologia .button_container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.container_tarjetas_podologia .tarjeta a {
+  self-align: center;
+  border: 0;
+  background: #ef3340;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 12px;
+ cursor: pointer;
+  margin-bottom: 0.5rem;
+}
+
+.container_tarjetas_podologia .tarjeta a:hover {
+  background: #c1101c;
 }
