@@ -5446,3 +5446,119 @@ button, .btn-primary, a.btn-primary, a.btn-primary:visited, .backup-restore .sin
 .container_tarjetas_podologia .tarjeta a:hover {
   background: #c1101c;
 }
+
+.format-tiles .section h1,
+.format-tiles .activity h1 {
+    border-left: none !important;
+    padding-left: 0 !important;
+}
+
+.format-tiles .section h1::before,
+.format-tiles .activity h1::before {
+    display: none !important;
+    content: none !important;
+}
+
+.format-tiles .header_sem_pers h1 {
+  color: white !important;
+}
+
+/* Tablas de lección */
+
+#attemptsform .results tr th {
+    white-space: normal;
+    min-width: 180px;
+    max-width: 240px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#attemptsform .results tr td {
+    white-space: normal;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#attemptsform .results tr th:first-child,
+#attemptsform .results tr td:first-child {
+    white-space: nowrap;
+    min-width: auto;
+    max-width: none;
+}
+
+#attemptsform .results tr th .form-check {
+  margin-top: 12px;
+}
+
+form.horizontal ul.choices li:nth-child(odd) {
+    background: #005eb850;
+    border-radius: 8px;
+}
+
+form.horizontal ul.choices li:nth-child(even) {
+    background: white;
+    border-radius: 8px;
+}
+
+form.horizontal ul.choices li {
+  margin: 1rem 0;
+  font-size: 18px;
+  width: 100%;
+}
+
+form.horizontal ul.choices li:nth-child(odd):hover {
+  background: #005eb875;
+}
+
+form.horizontal ul.choices li:nth-child(even):hover {
+  background: #c1c1c1;
+}
+
+#attemptsform .results tr th {
+    white-space: normal;
+    min-width: 180px;
+    max-width: 240px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#attemptsform .results tr td {
+    white-space: normal;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#attemptsform .results tr th:first-child,
+#attemptsform .results tr td:first-child {
+    white-space: nowrap;
+    min-width: auto;
+    max-width: none;
+}
+
+#attemptsform .results tr th .form-check {
+  margin-top: 12px;
+}
+
+form.vertical ul.choices li:nth-child(odd) {
+    background: #005eb850;
+    border-radius: 8px;
+}
+
+form.vertical ul.choices li:nth-child(even) {
+    background: white;
+    border-radius: 8px;
+}
+
+form.vertical ul.choices li {
+  margin: 1rem 0;
+  font-size: 18px;
+  width: 100%;
+}
+
+form.vertical ul.choices li:nth-child(odd):hover {
+  background: #005eb875;
+}
+
+form.vertical ul.choices li:nth-child(even):hover {
+  background: #c1c1c1;
+}
