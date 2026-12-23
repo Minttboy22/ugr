@@ -2,6 +2,20 @@ body.accessibility-fontface-sansserif, body.accessibility-fontface-sansserif *:n
     font-family: 'Ubuntu' !important;
 }
 
+#page,
+#adaptable-page-header-wrapper .navbar .dropdown-menu {
+  scrollbar-color: #005eb8 #fff !important;
+  scrollbar-width: thin;
+}
+
+.form-select,
+#id_moodlecontainer #fitem_id_description_editor .tox-tinymce,
+.fp-navbar,
+.filepicker-filelist,
+.filemanager-container {
+  border: solid 1px #005eb8 !important;
+}
+
 .btn {
   padding: 6px 12px 6px;
 }
@@ -899,6 +913,10 @@ padding-right: 0.7rem !important;
 transition: 0s !important;
 }
 
+.message-app .simplesearchform .btn {
+  padding: 0 2px 0 8px !important;
+}
+
 /* --- BARRA SUPERIOR ---*/
 .userinitials {
 margin-right: 0;
@@ -976,16 +994,17 @@ padding: 4px !important;
 
 /* --- ESTILO DE LOS INPUTS --- */
 .form-control {
-border-top -left-radius: 8px;
-border-bottom -left-radius: 8px;
-border: 1px solid #bbb; /*#CED4DA*/
-font-size: inherit;
-border-radius: 8px;
+  border-top -left-radius: 8px;
+  border-bottom -left-radius: 8px;
+  border: 2px solid #005eb8; 
+  font-size: inherit;
+  border-radius: 8px;
 }
 
 .form-control:focus {
-box-shadow: none;
-border-radius: 8px;
+  box-shadow: none;
+  border-radius: 8px;
+  border: 2px solid #005eb8;
 }
 
 .d-flex .mb-3 .form-control {
@@ -1580,10 +1599,17 @@ border-radius: 8px 0 0 8px;
 }
 
 .simplesearchform .btn-submit {
-border-radius: 0 8px 8px 0;
-font-size: 10px;
-border: 1px solid #CED4DA!important;
+  border-radius: 0 8px 8px 0;
+  font-size: 10px;
+  border: 1px solid #005eb8!important;
+  background: #005eb8;
+  color: white;
 }
+
+.simplesearchform .btn-submit:hover {
+  background: #004b92;
+}
+
 
 .footer .simplesearchform {
 margin-top: 10px;
@@ -2387,11 +2413,7 @@ color: #004B92;
 }
 
 .message-app .border-bottom .d-flex .afaicon {
-color: #005eb8;
-}
-
-.message-app  .border-bottom .d-flex .afaicon:hover {
-color: #004B92;
+  color: white;
 }
 
 .panel-header-container .simplesearchform .btn-submit {
@@ -3129,6 +3151,7 @@ padding: 6px 10px !important;
     background: #005eb8 !important;
     transition: 0s !important;
     padding: 0 !important;
+    box-shadow: 2px 2px 6px #00000095;
 }
 
 #local-accessibility-buttoncontainer button:hover {
@@ -5761,6 +5784,12 @@ color: black;
   color: white !important;
 }
 
+[data-state="show-drawer-left"] .drawerheader .draweractions .btn#courseindexdrawercontrolsmenubutton:hover {
+  color: white !important;
+  background: #005eb8 !important;
+  margin-top: 4px;
+}
+
 [data-state="show-drawer-left"] .drawerheader .drawerheading #courseindexdrawerheading .courseindex-chevron,
 [data-state="show-drawer-left"] .drawerheader .drawerheading #courseindexdrawerheading .courseindex-link,
 [data-state="show-drawer-left"] .courseindex .courseindex-item .courseindex-chevron,
@@ -5777,6 +5806,10 @@ color: black;
 
 [data-state="show-drawer-left"] .courseindex .courseindex-item:hover.dimmed .courseindex-link {
   color: #004b92;
+}
+
+[data-state="show-drawer-left"] .courseindex .courseindex-section {
+  border-top: solid 3px #005eb8;
 }
 
 #adaptable-page-header-wrapper .above-header .navbar .popover-region-toggle i {
@@ -5800,7 +5833,7 @@ color: black;
 }
 
 .course-content-header .tabs-wrapper .format_onetopic-tabs li a {
-  background: #d1d1d1;
+  background: #005eb825;
   border-left: solid 1px #005eb8;
 }
 
@@ -5816,4 +5849,191 @@ color: black;
 body.path-course-view .course-content-header .tabs-wrapper .format_onetopic-tabs > li:first-child,
 body.path-course-view .course-content-header .tabs-wrapper .format_onetopic-tabs > li:first-child > a {
   border-left: 0;
+}
+
+/* modificaciones de carousel provisorias */
+
+#frontblockregion .adaptable-block-region .block .content {
+  padding: 0 !important;
+}
+
+#frontblockregion .adaptable-block-region .block {
+  padding: 0 !important;
+}
+
+/* menú de perfil de usuario */
+
+.userprofile .profile_tree .node_category {
+  border: solid 2px #005eb8;
+  border-radius: 8px;
+}
+
+/* scroll lateral del generador de informes */
+
+[data-region="core_reportbuilder/report"] .no-overflow,
+.reportbuilder-report .table-responsive {
+    transform: rotateX(180deg);
+    overflow-x: auto;
+}
+
+/* 2. Vuelve a poner la tabla interna al derecho */
+[data-region="core_reportbuilder/report"] .no-overflow > table,
+.reportbuilder-report .table-responsive > table {
+    transform: rotateX(180deg);
+}
+
+/* Tablas de lección */
+
+#attemptsform .results tr th {
+    white-space: normal;
+    min-width: 180px;
+    max-width: 240px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#attemptsform .results tr td {
+    white-space: normal;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#attemptsform .results tr th:first-child,
+#attemptsform .results tr td:first-child {
+    white-space: nowrap;
+    min-width: auto;
+    max-width: none;
+}
+
+#attemptsform .results tr th .form-check {
+  margin-top: 12px;
+}
+
+form.horizontal ul.choices li:nth-child(odd) {
+    background: #005eb850;
+    border-radius: 8px;
+}
+
+form.horizontal ul.choices li:nth-child(even) {
+    background: white;
+    border-radius: 8px;
+}
+
+form.horizontal ul.choices li {
+  margin: 1rem 0;
+  font-size: 18px;
+  width: 100%;
+}
+
+form.horizontal ul.choices li:nth-child(odd):hover {
+  background: #005eb875;
+}
+
+form.horizontal ul.choices li:nth-child(even):hover {
+  background: #c1c1c1;
+}
+
+#attemptsform .results tr th {
+    white-space: normal;
+    min-width: 180px;
+    max-width: 240px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#attemptsform .results tr td {
+    white-space: normal;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#attemptsform .results tr th:first-child,
+#attemptsform .results tr td:first-child {
+    white-space: nowrap;
+    min-width: auto;
+    max-width: none;
+}
+
+#attemptsform .results tr th .form-check {
+  margin-top: 12px;
+}
+
+form.vertical ul.choices li:nth-child(odd) {
+    background: #005eb850;
+    border-radius: 8px;
+}
+
+form.vertical ul.choices li:nth-child(even) {
+    background: white;
+    border-radius: 8px;
+}
+
+form.vertical ul.choices li {
+  margin: 1rem 0;
+  font-size: 18px;
+  width: 100%;
+}
+
+form.vertical ul.choices li:nth-child(odd):hover {
+  background: #005eb875;
+}
+
+form.vertical ul.choices li:nth-child(even):hover {
+  background: #c1c1c1;
+}
+
+.page-link.active,
+.active > .page-link {
+  background: #005eb8;
+  color: white !important;
+}
+
+/* tabla de podo n2 */
+
+.LPODtabla2 {
+  border-collapse: collapse;
+  overflow: auto;
+}
+
+.LPODtabla2, .LPODtabla2 td, .LPODtabla2 th {
+  border: solid 1px #ccc !important;
+}
+
+.LPODtabla2 thead {
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+.LPODtabla2 td {
+  width: fit-content;
+  padding: 4px;
+}
+
+.LPODtabla2 thead td:nth-child(n+2) {
+  width: 40px;
+  text-align: center;
+}
+
+.LPODtabla2 tbody td:nth-child(n+2) {
+  text-align: center;
+}
+
+.LPODtabla2 tbody tr:nth-child(1), 
+.LPODtabla2 tbody tr:nth-child(7), 
+.LPODtabla2 tbody tr:nth-child(11), 
+.LPODtabla2 tbody tr:nth-child(14){
+  font-weight: 700;
+}
+
+.LPODtabla2 tbody td:nth-child(1) {
+  vertical-align: middle;
+}
+
+.LPODtabla2 th, .LPODtabla2 td {
+  padding: 4px 20px;
+}
+
+.obligatorio {
+  background: #2c2c2c;
+  color: white;
 }

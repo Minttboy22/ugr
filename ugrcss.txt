@@ -5562,3 +5562,59 @@ form.vertical ul.choices li:nth-child(odd):hover {
 form.vertical ul.choices li:nth-child(even):hover {
   background: #c1c1c1;
 }
+
+.page-link.active,
+.active > .page-link {
+  background: #005eb8;
+  color: white !important;
+}
+
+/* tabla de podo n2 */
+
+.LPODtabla2 {
+  border-collapse: collapse;
+  overflow: auto;
+}
+
+.LPODtabla2, .LPODtabla2 td, .LPODtabla2 th {
+  border: solid 1px #ccc !important;
+}
+
+.LPODtabla2 thead {
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+.LPODtabla2 td {
+  width: fit-content;
+  padding: 4px;
+}
+
+.LPODtabla2 thead td:nth-child(n+2) {
+  width: 40px;
+  text-align: center;
+}
+
+.LPODtabla2 tbody td:nth-child(n+2) {
+  text-align: center;
+}
+
+.LPODtabla2 tbody tr:nth-child(1), 
+.LPODtabla2 tbody tr:nth-child(7), 
+.LPODtabla2 tbody tr:nth-child(11), 
+.LPODtabla2 tbody tr:nth-child(14){
+  font-weight: 700;
+}
+
+.LPODtabla2 tbody td:nth-child(1) {
+  vertical-align: middle;
+}
+
+.LPODtabla2 th, .LPODtabla2 td {
+  padding: 4px 20px;
+}
+
+.obligatorio {
+  background: #2c2c2c;
+  color: white;
+}
